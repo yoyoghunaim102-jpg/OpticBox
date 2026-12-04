@@ -1,0 +1,6 @@
+{
+  "name": "OpticBox",
+  "description": "An optical frosted-glass utility studio over a reactive dot field featuring text-to-speech, 56-language translation, wrong-keyboard layout repair, code-to-file export, and local algorithmic background removal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
